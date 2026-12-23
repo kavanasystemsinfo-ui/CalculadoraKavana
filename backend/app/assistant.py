@@ -271,7 +271,7 @@ async def responder(api_key: str, pregunta: str) -> dict:
             '- Si NO la contiene, di literalmente: "Eso no está en la documentación '
             'del proyecto." y nada más.',
             "- NUNCA inventes datos, métricas, archivos ni decisiones fuera del contexto.",
-            '- Al final añade "Ver: fuente1, fuente2" solo si usaste el contexto.',
+            "- No añadas una línea de fuentes al final: la aplicación ya las muestra.",
         ]
     )
     user_prompt = f"PREGUNTA:\n{pregunta}\n\nCONTEXTO (documentación del proyecto):\n{contexto}"
