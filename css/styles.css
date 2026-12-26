@@ -896,7 +896,7 @@ p {
     width: auto;
     min-width: 88px;
     min-height: 38px;
-    padding: 0 10px;
+    padding: 0 32px 0 10px; /* hueco para la flecha */
     font-size: 12.5px;
 }
 
